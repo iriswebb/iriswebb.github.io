@@ -2,7 +2,6 @@ baseURL = 'https://iriswebb.github.io'
 languageCode = 'en-us'
 title = "Iris Webb"
 theme = 'okw'
-publishDir = 'docs/'
 disableHugoGeneratorInject = true
 enableEmoji = true
 
