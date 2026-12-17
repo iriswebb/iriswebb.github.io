@@ -12,10 +12,10 @@ Email
 88x31 (you can embed this into your site)
 : [![My Userbox](/8831.png)](https://webb.is-a.dev/8831.png)
 
-I am at the time of writing 17, a high school student, and starting to transition.
-And have been programming and learning about how computers work for a
+I am at the time of writing 18 and starting to transition.
+And have been programming and learning about how computers work for
 several years. I know how to work a variety of languages, tools, and systems
-extensively. Mainly C, Rust, Lua, Bash, and Linux.
+extensively. C, Rust, Lua, Bash, JavaScript, and Linux.
 
 I do not use AI, and never will, I work as if it doesn't exist.
 
